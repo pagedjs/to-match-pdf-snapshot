@@ -1,7 +1,5 @@
 import { expect, test } from '@playwright/test'
-// @ts-expect-error
-import { calculateSha1, sanitizeForFilePath } from 'playwright-core/lib/utils'
-import { sameFileSize } from './utils'
+import { calculateSha1, sameFileSize, sanitizeForFilePath } from './utils'
 import { pdfToPng } from './pdf-to-png'
 
 type ToMatchSnapShotOptions = {

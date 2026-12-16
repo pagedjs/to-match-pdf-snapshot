@@ -1,7 +1,7 @@
 {
-  "name": "to-match-pdf-snapshot",
-  "version": "0.0.1",
-  "description": "Test visual regression of PDFs in Playwright.",
+  "name": "@pagedjs/to-match-pdf-snapshot",
+  "version": "1.1.5",
+  "description": "Test visual regression of PDFs in Playwright. Fork of to-match-pdf-snapshot that works with Playwright 1.66+.",
   "keywords": [
     "playwright",
     "pdf-snapshot",
@@ -9,13 +9,13 @@
     "pdf compare",
     "pdf comparison"
   ],
-  "homepage": "https://github.com/doczilla-app/to-match-pdf-snapshot",
+  "homepage": "https://github.com/pagedjs/to-match-pdf-snapshot",
   "bugs": {
-    "url": "https://github.com/doczilla-app/to-match-pdf-snapshot/issues"
+    "url": "https://github.com/pagedjs/to-match-pdf-snapshot/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/doczilla-app/to-match-pdf-snapshot.git"
+    "url": "https://github.com/pagedjs/to-match-pdf-snapshot.git"
   },
   "license": "MIT",
   "author": {
@@ -34,7 +34,8 @@
   "scripts": {
     "build": "tsc",
     "lint": "eslint --ext .ts .",
-    "test": "jest --passWithNoTests"
+    "test": "jest --passWithNoTests",
+    "prepare": "tsc"
   },
   "dependencies": {
     "@napi-rs/canvas": "0.1.92",
@@ -60,5 +61,15 @@
   "packageManager": "yarn@4.12.0",
   "engines": {
     "node": ">=18.*"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "!dist/__tests__"
+  ],
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0"
   }
 }
